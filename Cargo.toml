@@ -3,4 +3,8 @@ name = "bbsrust"
 version = "0.1.0"
 edition = "2024"
 
+[workspace]
+members = ["interest_calculation"]
+resolver = "3"
+
 [dependencies]
